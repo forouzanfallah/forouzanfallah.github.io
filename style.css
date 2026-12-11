@@ -258,3 +258,44 @@ nav .container {
 
 /* Paper link rows use <nav>; keep the top-menu bar style off them */
 #publications nav { border: 0; background: none; }
+
+/* ===== Dec 2026 update ===== */
+
+/* "Open to internships" note in the header */
+.callout {
+  margin: 12px 0 0;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--link);
+  border-radius: 8px;
+  background: rgba(127, 127, 127, 0.06);
+}
+
+/* Research highlights in About */
+.highlights { margin: 4px 0 12px 20px; }
+
+/* Publication cards */
+#publications .pub-alias { font-weight: normal; color: var(--muted); }
+#publications .pub-summary { margin: 0 0 6px 0; font-size: 0.95rem; }
+#publications .badge--accepted,
+#publications .badge--award {
+  background: rgba(22, 163, 74, 0.10);
+  border-color: rgba(22, 163, 74, 0.35);
+}
+/* Figures are diagrams with transparent backgrounds: keep them readable in dark mode */
+#publications .pub-figure img { background: #fff; }
+#publications .more-pubs-title { margin-top: 18px; }
+#publications .more-pubs { margin: 4px 0 12px 20px; }
+
+/* Experience */
+.exp-list { list-style: none; margin: 0; padding: 0; }
+.exp-list > li + li { margin-top: 12px; }
+.exp-list h3 { margin: 0 0 2px 0; }
+.exp-list p { margin: 2px 0; }
+
+/* Phones: stack the photo above the name instead of squeezing the text */
+@media (max-width: 600px) {
+  :root { --avatar: 132px; }
+  .hero { grid-template-columns: 1fr; }
+  header { padding: 24px 12px; }
+}
